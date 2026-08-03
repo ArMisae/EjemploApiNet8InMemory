@@ -1,0 +1,6 @@
+@EjemploApiNet8InMemory_HostAddress = http://localhost:5293
+
+GET {{EjemploApiNet8InMemory_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
